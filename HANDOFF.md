@@ -11,6 +11,8 @@ Stack: **TypeScript + Vite + Phaser 4**
 /home/pixelbot/football-manager
 ```
 
+GitHub: https://github.com/thanakon228/football-manager
+
 เปิดใน Cursor:
 ```bash
 cursor /home/pixelbot/football-manager
@@ -119,4 +121,4 @@ src/
 
 ## อัปเดตล่าสุด
 
-2026-06-18 — Transfer market (ซื้อ/ขาย, filter position, squad max 20)
+2026-06-18 — อัปโหลด GitHub (v0.3) · โปรเจกต์ปิด session แล้ว — งานถัดไป: Training

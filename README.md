@@ -38,6 +38,5 @@ src/
 
 ## Prompt ถัดไป (vibe coding)
 
-- "เพิ่มหน้า Transfer market ใน Hub"
-- "ปรับ MatchEngine ให้ GK เซฟลูกได้"
+- "อ่าน HANDOFF.md แล้วทำ Training ตาม Phase 2"
 - "เพิ่ม PWA config"
